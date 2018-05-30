@@ -5,6 +5,7 @@ raspi-config -> enable SPI
 # Test program:
 
 wget https://casper.berkeley.edu/svn/trunk/roach/sw/linux/Documentation/spi/spidev_test.c
+
 gcc spidev_test.c -o spidev_test
 ./spidev_test -D /dev/spidev0.0 -s 2000000
 
