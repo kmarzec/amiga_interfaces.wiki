@@ -1,6 +1,6 @@
 # Default mapping
 
-dev/ttyAMA0 -> Bluetooth
+/dev/ttyAMA0 -> Bluetooth
 /dev/ttyS0 -> GPIO serial port.
 
 ls -lh /dev/serial* 
