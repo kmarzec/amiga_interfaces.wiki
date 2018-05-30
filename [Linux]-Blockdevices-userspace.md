@@ -13,7 +13,8 @@ mount /dev/loop0 /mnt/test ==> mount to the test directory…
 
 # Query blockdevice parameters
 
-sudo blockdev --getsize64 /dev/sda returns size in bytes.
-sudo blockdev --getsize /dev/sda returns size in sectors.
+sudo blockdev --getsize64 /dev/sda -> returns size in bytes.
+
+sudo blockdev --getsize /dev/sda -> returns size in sectors.
 
 sudo fdisk -l /dev/sda
